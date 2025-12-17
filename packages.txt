@@ -1,0 +1,14 @@
+ai-shift-summary/
+  package.json
+  vite.config.ts
+  tailwind.config.ts
+  postcss.config.js
+  index.html
+  src/
+    main.tsx
+    App.tsx
+    styles.css
+    storage.ts
+    domain.ts
+    logic.ts
+    excel.ts
